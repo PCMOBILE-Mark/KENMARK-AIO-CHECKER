@@ -1,0 +1,6 @@
+{
+  "name": "KenMark AIO Checker",
+  "description": "All-in-one hardware specification inspector, peripheral tester, network analyzer, CPU/GPU/RAM stress diagnostic suite, and exportable PDF report generator.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
